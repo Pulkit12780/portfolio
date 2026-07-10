@@ -5,30 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pulkit Khandelwal — Product Manager</title>
 <meta name="description" content="Pulkit Khandelwal — Senior Product Manager with 6 years scaling consumer products across India, SEA, and EMEA. AI-native product builder.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b3502c'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23f6f2ea' text-anchor='middle'%3EPK%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff6a3d'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%230b0a09' text-anchor='middle'%3EPK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<div class="bg-blobs" aria-hidden="true">
-  <span class="blob blob-1"></span>
-  <span class="blob blob-2"></span>
-  <span class="blob blob-3"></span>
-</div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
 
 <header class="nav">
   <div class="nav-inner">
-    <a href="#top" class="nav-brand">Pulkit Khandelwal</a>
+    <a href="#top" class="nav-brand">PK</a>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
     <nav class="nav-links" id="navLinks">
-      <a href="#about">About</a>
+      <a href="#work">Work</a>
       <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -39,246 +35,213 @@
 <main>
 
   <section id="top" class="hero">
-    <div class="hero-text reveal">
-      <p class="eyebrow">Senior Product Manager · OYO Rooms</p>
-      <h1>I build products that turn discovery into revenue —<br class="hide-mobile"> and lately, <em>products that build themselves.</em></h1>
-      <p class="hero-sub">
-        6 years scaling consumer products across India, Southeast Asia, and EMEA.
-        <strong>$30M+</strong> in annual realised revenue across pricing, booking funnels, and payments.
-        Now applying the same product instinct to AI-native systems — LLMs, RAG, and agentic workflows.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#projects">See projects</a>
-        <a class="btn btn-ghost" href="mailto:pulkitk27@gmail.com">Get in touch</a>
-      </div>
-      <div class="hero-links">
-        <a href="https://github.com/Pulkit12780" target="_blank" rel="noopener">GitHub</a>
-        <span class="dot">·</span>
-        <a href="https://www.linkedin.com/in/pulkit-khandelwal27/" target="_blank" rel="noopener">LinkedIn</a>
-        <span class="dot">·</span>
-        <a href="mailto:pulkitk27@gmail.com">pulkitk27@gmail.com</a>
-      </div>
-    </div>
-    <div class="hero-photo reveal" style="transition-delay:.15s">
+    <p class="eyebrow reveal">Senior PM · OYO Rooms <span class="clock" id="localTime">IST</span></p>
+    <h1 class="hero-title reveal">
+      I turn <em>discovery</em><br>
+      into <em>revenue.</em><br>
+      <span class="hero-title-small">Now I build the AI that will replace half my job.</span>
+    </h1>
+
+    <div class="hero-photo reveal" id="tiltPhoto" style="transition-delay:.1s">
       <div class="polaroid">
         <img src="assets/headshot.png" alt="Portrait of Pulkit Khandelwal">
       </div>
-      <span class="hero-tag hero-tag-1">Gurgaon, India</span>
-      <span class="hero-tag hero-tag-2" id="localTime">IST</span>
+      <span class="hero-tag">Gurgaon, India</span>
+    </div>
+
+    <div class="hero-foot reveal" style="transition-delay:.2s">
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#work">See the work</a>
+        <a class="btn btn-ghost" href="mailto:pulkitk27@gmail.com">pulkitk27@gmail.com</a>
+      </div>
+      <div class="hero-links">
+        <a href="https://github.com/Pulkit12780" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/pulkit-khandelwal27/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
     </div>
   </section>
 
-  <section class="stats" aria-label="Career impact">
-    <div class="stat-tile reveal">
+  <section class="stats-band" aria-label="Career impact">
+    <div class="stat reveal">
       <span class="stat-value" data-count-to="30" data-prefix="$" data-suffix="M+">$0M+</span>
-      <span class="stat-label">annual realised revenue driven</span>
+      <span class="stat-label">revenue driven</span>
     </div>
-    <div class="stat-tile reveal" style="transition-delay:.08s">
+    <div class="stat reveal" style="transition-delay:.06s">
       <span class="stat-value" data-count-to="40" data-suffix="%">0%</span>
-      <span class="stat-label">peak conversion improvement</span>
+      <span class="stat-label">peak conversion lift</span>
     </div>
-    <div class="stat-tile reveal" style="transition-delay:.16s">
+    <div class="stat reveal" style="transition-delay:.12s">
       <span class="stat-value" data-count-to="6">0</span>
-      <span class="stat-label">years, 3 regions (India · SEA · EMEA)</span>
+      <span class="stat-label">years · 3 regions</span>
     </div>
-    <div class="stat-tile reveal" style="transition-delay:.24s">
+    <div class="stat reveal" style="transition-delay:.18s">
       <span class="stat-value" data-count-to="5">0</span>
-      <span class="stat-label">product managers &amp; analysts led</span>
+      <span class="stat-label">people managed</span>
     </div>
   </section>
 
-  <section id="about" class="section">
-    <p class="section-label reveal">About</p>
-    <div class="about-grid">
-      <p class="about-lead reveal">
-        I started as a civil engineer, went to business school to learn how markets actually work,
-        and have spent the last six years turning that into products people book, pay for, and come back to at OYO.
-      </p>
-      <p class="about-body reveal" style="transition-delay:.1s">
-        Along the way I picked up the habit of building the things I'd otherwise just spec out for an engineering team —
-        which is how I ended up writing LangGraph agents and FastAPI services on the side. I care about the same thing in both
-        worlds: does this actually make the outcome better for the person on the other end, measurably, not just in theory.
-        I'm now looking for a Staff PM role where I can do that at a bigger, harder scope.
-      </p>
+  <section id="work" class="section">
+    <div class="section-head reveal">
+      <p class="section-label">Selected work</p>
+      <p class="section-note">Side builds — I write the code myself, mostly AI-native tools.</p>
+    </div>
+
+    <div class="project-grid">
+
+      <a class="project-card reveal" href="https://github.com/Pulkit12780/Ytinerary" target="_blank" rel="noopener">
+        <div class="project-cover cover-1">
+          <svg class="cover-art" viewBox="0 0 200 120" preserveAspectRatio="none"><path d="M0,90 Q40,40 80,70 T160,50 T200,80" /><circle cx="40" cy="55" r="2.5"/><circle cx="120" cy="40" r="2.5"/><circle cx="170" cy="65" r="2.5"/></svg>
+          <span class="project-name">Ytinerary</span>
+        </div>
+        <div class="project-body">
+          <p>Turns YouTube travel videos + Maps links into a route-optimised, day-by-day itinerary.</p>
+          <div class="tags"><span>Python</span><span>LangGraph</span></div>
+        </div>
+      </a>
+
+      <a class="project-card reveal" style="transition-delay:.06s" href="https://github.com/Pulkit12780/AI-powered-upskilling-tool" target="_blank" rel="noopener">
+        <div class="project-cover cover-2">
+          <svg class="cover-art" viewBox="0 0 200 120"><polyline points="10,100 50,70 90,85 130,40 170,55" /><circle cx="170" cy="55" r="3"/></svg>
+          <span class="project-name">Upskilling Tool</span>
+        </div>
+        <div class="project-body">
+          <p>Resume in, target role in, a personalised skill-gap plan out — a real LLM app, not a demo.</p>
+          <div class="tags"><span>LLM</span><span>RAG</span></div>
+        </div>
+      </a>
+
+      <a class="project-card reveal" href="https://github.com/Pulkit12780/blog-writing-agent" target="_blank" rel="noopener">
+        <div class="project-cover cover-3">
+          <svg class="cover-art" viewBox="0 0 200 120"><line x1="20" y1="30" x2="150" y2="30"/><line x1="20" y1="55" x2="180" y2="55"/><line x1="20" y1="80" x2="120" y2="80"/></svg>
+          <span class="project-name">Blog Agent</span>
+        </div>
+        <div class="project-body">
+          <p>LangGraph agent that researches live via Tavily, then writes a structured long-form post end to end.</p>
+          <div class="tags"><span>LangGraph</span><span>Agentic AI</span></div>
+        </div>
+      </a>
+
+      <a class="project-card reveal" style="transition-delay:.06s" href="https://github.com/Pulkit12780/churn_prediction_using_ML" target="_blank" rel="noopener">
+        <div class="project-cover cover-4">
+          <svg class="cover-art" viewBox="0 0 200 120"><circle cx="100" cy="60" r="35" fill="none"/><circle cx="100" cy="60" r="20" fill="none"/><circle cx="100" cy="60" r="4"/></svg>
+          <span class="project-name">Churn API</span>
+        </div>
+        <div class="project-body">
+          <p>XGBoost churn model served through FastAPI with Pydantic-validated requests.</p>
+          <div class="tags"><span>FastAPI</span><span>XGBoost</span></div>
+        </div>
+      </a>
+
+      <a class="project-card reveal" href="https://github.com/Pulkit12780/sentiment_analysis_api" target="_blank" rel="noopener">
+        <div class="project-cover cover-5">
+          <svg class="cover-art" viewBox="0 0 200 120"><path d="M10,60 Q30,20 50,60 T90,60 T130,60 T170,60"/></svg>
+          <span class="project-name">Sentiment API</span>
+        </div>
+        <div class="project-body">
+          <p>Real-time text classification via an LSTM model tuned for low-latency inference.</p>
+          <div class="tags"><span>FastAPI</span><span>LSTM</span></div>
+        </div>
+      </a>
+
+      <a class="project-card project-card-more reveal" style="transition-delay:.06s" href="https://github.com/Pulkit12780" target="_blank" rel="noopener">
+        <div class="project-more-inner">
+          <span class="project-more-arrow">↗</span>
+          <span class="project-name">More on GitHub</span>
+          <p>Chatbots, RAG pipelines, a few classic ML models.</p>
+        </div>
+      </a>
+
     </div>
   </section>
 
   <section id="experience" class="section">
-    <p class="section-label reveal">Experience</p>
+    <div class="section-head reveal">
+      <p class="section-label">Experience</p>
+    </div>
 
     <div class="timeline">
 
       <article class="role reveal">
         <div class="role-head">
-          <div>
-            <h3>Senior Product Manager II — Direct Demand (Global)</h3>
-            <p class="role-company">OYO Rooms</p>
-          </div>
-          <p class="role-date">Aug 2023 — Present</p>
+          <h3>Senior PM II — Direct Demand <span class="role-scope">(Global)</span></h3>
+          <p class="role-date">OYO Rooms · Aug 2023 — Present</p>
         </div>
-        <p class="role-context">Owned revenue growth across App and Web for the global direct-demand business. Led a team of 3 PMs and 2 product analysts.</p>
-        <ul class="role-points">
-          <li>Built an AI-powered video platform that automated promo video creation from listing photos, fixing inconsistent property content and driving a <strong>$2M</strong> increase in annual revenue.</li>
-          <li>Launched <strong>CheckIn</strong>, a new app for discovering premium properties — led the end-to-end launch with Brand, Growth, and Ops, scaling to <strong>40K+ DAU</strong> and <strong>$1M</strong> in annual revenue.</li>
-          <li>Improved price transparency across hotels, homes, and resorts globally, lifting conversion <strong>8%</strong> and adding <strong>$5M</strong> in annual revenue, validated through A/B testing.</li>
-          <li>Redesigned the discovery-to-booking funnel with a personalised homepage and 3-click booking flow — <strong>+4%</strong> conversion, ~<strong>$3M</strong> in annual revenue.</li>
-          <li>Ran acquisition-to-conversion optimisation for a <strong>$1.5M</strong> regional brand campaign, partnering with Brand and Ops on landing-page conversion.</li>
-        </ul>
+        <p class="role-line">Led global revenue growth across App &amp; Web, managing 3 PMs and 2 analysts.</p>
+        <div class="chip-row">
+          <span class="chip"><strong>$2M</strong> AI video platform</span>
+          <span class="chip"><strong>40K DAU</strong> CheckIn launch</span>
+          <span class="chip"><strong>+8%</strong> price transparency</span>
+          <span class="chip"><strong>+4%</strong> booking redesign</span>
+          <span class="chip"><strong>$1.5M</strong> brand campaign</span>
+        </div>
       </article>
 
       <article class="role reveal">
         <div class="role-head">
-          <div>
-            <h3>Senior Product Manager I — Consumer &amp; Revenue (India &amp; SEA)</h3>
-            <p class="role-company">OYO Rooms</p>
-          </div>
-          <p class="role-date">Aug 2022 — Jul 2023</p>
+          <h3>Senior PM I — Consumer &amp; Revenue <span class="role-scope">(India &amp; SEA)</span></h3>
+          <p class="role-date">OYO Rooms · Aug 2022 — Jul 2023</p>
         </div>
-        <ul class="role-points">
-          <li>Revamped OYO's design system and redesigned the global D2C apps for a consistent booking experience.</li>
-          <li>Designed a prepayment framework for India, Indonesia &amp; Malaysia to cut on-ground revenue leakage from ground operators — lowered cancellation rate and added <strong>$7M</strong> in annual realised revenue.</li>
-        </ul>
+        <p class="role-line">Revamped OYO's design system and the global D2C booking experience.</p>
+        <div class="chip-row">
+          <span class="chip"><strong>$7M</strong> prepayment framework (India/Indonesia/Malaysia)</span>
+        </div>
       </article>
 
       <article class="role reveal">
         <div class="role-head">
-          <div>
-            <h3>Product Manager III &amp; II — Consumer Apps (India)</h3>
-            <p class="role-company">OYO Rooms</p>
-          </div>
-          <p class="role-date">Sep 2020 — Jul 2022</p>
+          <h3>PM III &amp; II — Consumer Apps <span class="role-scope">(India)</span></h3>
+          <p class="role-date">OYO Rooms · Sep 2020 — Jul 2022</p>
         </div>
-        <p class="role-context">Owned consumer app product areas across discovery and booking for the India market.</p>
+        <p class="role-line">Owned discovery &amp; booking product areas for the India consumer app.</p>
       </article>
 
     </div>
 
-    <div class="awards reveal">
-      <h3 class="awards-title">Awards</h3>
-      <ul class="awards-list">
-        <li><span>Direct Demand Growth</span><span class="award-date">Q1 2026</span></li>
-        <li><span>Big Impact Award</span><span class="award-date">Q3 2024</span></li>
-        <li><span>Building Block Product Excellence Award</span><span class="award-date">Q4 2022</span></li>
-        <li><span>Big Impact Award</span><span class="award-date">Q2 2022</span></li>
-        <li><span>Product Innovation Award</span><span class="award-date">Q2 2021</span></li>
-      </ul>
+    <div class="badges reveal">
+      <span class="badge">Direct Demand Growth · Q1 '26</span>
+      <span class="badge">Big Impact · Q3 '24</span>
+      <span class="badge">Product Excellence · Q4 '22</span>
+      <span class="badge">Big Impact · Q2 '22</span>
+      <span class="badge">Product Innovation · Q2 '21</span>
     </div>
   </section>
 
-  <section id="projects" class="section">
-    <p class="section-label reveal">Selected projects</p>
-    <p class="section-sub reveal">Side projects where I write the code myself — mostly AI-native tools, built to understand what I'm asking engineering teams to ship.</p>
-
-    <div class="project-grid">
-
-      <article class="project-card reveal">
-        <div class="project-cover cover-1">
-          <span class="cover-glyph">✈</span>
-        </div>
-        <div class="project-body">
-          <h3>Ytinerary</h3>
-          <p>An AI travel planner that turns YouTube travel videos and Google Maps links into a visual, route-optimised, day-by-day itinerary on an interactive map.</p>
-          <div class="tags"><span>Python</span><span>LangGraph</span><span>Maps API</span></div>
-          <a class="project-link" href="https://github.com/Pulkit12780/Ytinerary" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </div>
-      </article>
-
-      <article class="project-card reveal" style="transition-delay:.08s">
-        <div class="project-cover cover-2">
-          <span class="cover-glyph">▲</span>
-        </div>
-        <div class="project-body">
-          <h3>AI-Powered Upskilling Tool</h3>
-          <p>Upload a resume, pick a target role, and get a personalised skill-gap analysis with curated course and video recommendations — an end-to-end LLM application, not just a demo.</p>
-          <div class="tags"><span>LLM</span><span>RAG</span><span>Python</span></div>
-          <a class="project-link" href="https://github.com/Pulkit12780/AI-powered-upskilling-tool" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </div>
-      </article>
-
-      <article class="project-card reveal">
-        <div class="project-cover cover-3">
-          <span class="cover-glyph">✎</span>
-        </div>
-        <div class="project-body">
-          <h3>Blog-Writing Agent</h3>
-          <p>An agentic workflow built with LangGraph that researches a topic via real-time Tavily search and generates a structured, long-form article end-to-end.</p>
-          <div class="tags"><span>LangGraph</span><span>Agentic AI</span><span>Tavily</span></div>
-          <a class="project-link" href="https://github.com/Pulkit12780/blog-writing-agent" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </div>
-      </article>
-
-      <article class="project-card reveal" style="transition-delay:.08s">
-        <div class="project-cover cover-4">
-          <span class="cover-glyph">⟲</span>
-        </div>
-        <div class="project-body">
-          <h3>Churn Prediction API</h3>
-          <p>A production-shaped API that predicts customer churn from an XGBoost model, served through FastAPI with Pydantic-validated requests.</p>
-          <div class="tags"><span>FastAPI</span><span>XGBoost</span><span>ML</span></div>
-          <a class="project-link" href="https://github.com/Pulkit12780/churn_prediction_using_ML" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </div>
-      </article>
-
-      <article class="project-card reveal">
-        <div class="project-cover cover-5">
-          <span class="cover-glyph">◎</span>
-        </div>
-        <div class="project-body">
-          <h3>Sentiment Analysis API</h3>
-          <p>Real-time text classification served via FastAPI, backed by an LSTM model optimised for low-latency deep-learning inference.</p>
-          <div class="tags"><span>FastAPI</span><span>LSTM</span><span>Deep Learning</span></div>
-          <a class="project-link" href="https://github.com/Pulkit12780/sentiment_analysis_api" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </div>
-      </article>
-
-      <article class="project-card project-card-more reveal" style="transition-delay:.08s">
-        <div class="project-body project-body-more">
-          <h3>More on GitHub</h3>
-          <p>A few more experiments — chatbots, RAG pipelines, classic ML models.</p>
-          <a class="btn btn-ghost" href="https://github.com/Pulkit12780" target="_blank" rel="noopener">github.com/Pulkit12780 ↗</a>
-        </div>
-      </article>
-
+  <section id="skills" class="section skills-section">
+    <div class="section-head reveal">
+      <p class="section-label">Skills</p>
     </div>
   </section>
 
-  <section id="skills" class="section">
-    <p class="section-label reveal">Skills</p>
-    <div class="skills-grid">
-      <div class="skill-group reveal">
-        <h3>Product</h3>
-        <div class="pills">
-          <span>Product Strategy</span><span>Roadmapping</span><span>Problem Discovery</span>
-          <span>User &amp; Market Research</span><span>Funnel Optimization</span><span>A/B Testing</span>
-          <span>Growth Strategy</span><span>P&amp;L Ownership</span><span>GTM Planning</span>
-          <span>Cross-functional Leadership</span><span>Figma</span><span>SQL</span>
-        </div>
-      </div>
-      <div class="skill-group reveal" style="transition-delay:.1s">
-        <h3>AI &amp; Technical</h3>
-        <div class="pills">
-          <span>GenAI &amp; LLM Systems</span><span>Agentic AI</span><span>RAG</span>
-          <span>LangChain / LangGraph</span><span>LLM Evaluation</span><span>FastAPI</span>
-          <span>TensorFlow / Keras</span><span>Scikit-learn</span><span>Docker</span>
-          <span>Git &amp; GitHub</span><span>MLOps</span>
-        </div>
-      </div>
+  <div class="marquee reveal" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Product Strategy</span><span>·</span><span>A/B Testing</span><span>·</span><span>Funnel Optimization</span><span>·</span>
+      <span>GTM Planning</span><span>·</span><span>P&amp;L Ownership</span><span>·</span><span>SQL</span><span>·</span><span>Figma</span><span>·</span>
+      <span>Product Strategy</span><span>·</span><span>A/B Testing</span><span>·</span><span>Funnel Optimization</span><span>·</span>
+      <span>GTM Planning</span><span>·</span><span>P&amp;L Ownership</span><span>·</span><span>SQL</span><span>·</span><span>Figma</span><span>·</span>
     </div>
+  </div>
+  <div class="marquee marquee-reverse reveal" aria-hidden="true">
+    <div class="marquee-track">
+      <span>GenAI &amp; LLM Systems</span><span>·</span><span>Agentic AI</span><span>·</span><span>RAG</span><span>·</span>
+      <span>LangGraph</span><span>·</span><span>FastAPI</span><span>·</span><span>TensorFlow</span><span>·</span><span>Docker</span><span>·</span>
+      <span>GenAI &amp; LLM Systems</span><span>·</span><span>Agentic AI</span><span>·</span><span>RAG</span><span>·</span>
+      <span>LangGraph</span><span>·</span><span>FastAPI</span><span>·</span><span>TensorFlow</span><span>·</span><span>Docker</span><span>·</span>
+    </div>
+  </div>
 
+  <section class="section edu-section">
     <div class="edu reveal">
-      <h3>Education</h3>
+      <p class="section-label">Education</p>
       <ul class="edu-list">
-        <li><strong>MBA</strong>, MDI Gurgaon — Marketing &amp; Finance <span class="edu-date">2018–2020</span></li>
-        <li><strong>B.Tech, Civil Engineering</strong>, IIT Roorkee <span class="edu-date">2013–2017</span></li>
-        <li>Growth Marketing Minidegree, CXL Institute <span class="edu-date">2020</span></li>
+        <li><strong>MBA</strong>, MDI Gurgaon <span class="edu-date">2018–20</span></li>
+        <li><strong>B.Tech, Civil Engineering</strong>, IIT Roorkee <span class="edu-date">2013–17</span></li>
       </ul>
     </div>
   </section>
 
   <section id="contact" class="section contact-section">
-    <p class="section-label reveal">Let's talk</p>
-    <h2 class="contact-headline reveal">Open to <em>Staff Product Manager</em> roles.</h2>
-    <p class="section-sub reveal">Happy to walk through any of the above in more depth — funnel math, the AI projects, or how I've managed teams of PMs.</p>
+    <p class="section-label reveal">Let's talk_</p>
+    <h2 class="contact-headline reveal">Open to <em>Staff PM</em> roles.</h2>
     <div class="hero-actions reveal">
       <a class="btn btn-primary" href="mailto:pulkitk27@gmail.com">pulkitk27@gmail.com</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/pulkit-khandelwal27/" target="_blank" rel="noopener">LinkedIn ↗</a>
