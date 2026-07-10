@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulkit Khandelwal — Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .resume-wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  .resume-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap; margin-bottom: 8px; }
+  .resume-name { font-family: var(--font-serif); font-size: 2rem; font-weight: 600; margin: 0; }
+  .resume-role { color: var(--ink-secondary); margin: 6px 0 0; }
+  .resume-contact { color: var(--ink-secondary); font-size: 0.92rem; margin: 14px 0 40px; }
+  .resume-contact a { color: var(--accent); }
+  .resume-contact .dot { margin: 0 8px; }
+  .r-section { margin-bottom: 36px; }
+  .r-title {
+    font-family: var(--font-serif); font-style: italic; font-weight: 500;
+    color: var(--ink); font-size: 1.2rem; margin: 0 0 16px;
+    border-bottom: 1px solid var(--line); padding-bottom: 8px;
+  }
+  .r-role-head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+  .r-role-head h3 { font-size: 1rem; margin: 0; }
+  .r-company { color: var(--accent); font-weight: 600; font-size: 0.9rem; margin: 2px 0 0; }
+  .r-date { color: var(--ink-muted); font-size: 0.85rem; white-space: nowrap; }
+  .r-points { margin: 10px 0 24px; padding-left: 20px; color: var(--ink-secondary); font-size: 0.94rem; }
+  .r-points li { margin-bottom: 6px; }
+  .r-points strong { color: var(--ink); }
+  .r-flat { color: var(--ink-secondary); font-size: 0.94rem; margin: 0 0 24px; }
+  .r-flat:last-child { margin-bottom: 0; }
+  .r-list { list-style: none; margin: 0; padding: 0; color: var(--ink-secondary); font-size: 0.94rem; }
+  .r-list li { display: flex; justify-content: space-between; padding: 6px 0; }
+  .print-bar {
+    position: sticky; top: 0; z-index: 10;
+    display: flex; justify-content: flex-end; gap: 10px;
+    padding: 16px 24px; background: color-mix(in srgb, var(--bg) 85%, transparent);
+    backdrop-filter: blur(8px);
+  }
+  @media print {
+    .print-bar, .bg-blobs { display: none !important; }
+    body { background: #fff; }
+    .resume-wrap { padding: 0; max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<div class="bg-blobs" aria-hidden="true">
+  <span class="blob blob-1"></span>
+  <span class="blob blob-2"></span>
+</div>
+
+<div class="print-bar">
+  <a class="btn btn-ghost" href="index.html">← Back to site</a>
+  <button class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<div class="resume-wrap">
+
+  <div class="resume-top">
+    <div>
+      <h1 class="resume-name">Pulkit Khandelwal</h1>
+      <p class="resume-role">Senior Product Manager</p>
+    </div>
+  </div>
+  <p class="resume-contact">
+    <a href="mailto:pulkitk27@gmail.com">pulkitk27@gmail.com</a>
+    <span class="dot">·</span>
+    <a href="https://www.linkedin.com/in/pulkit-khandelwal27/" target="_blank" rel="noopener">LinkedIn</a>
+    <span class="dot">·</span>
+    <a href="https://github.com/Pulkit12780" target="_blank" rel="noopener">GitHub</a>
+  </p>
+
+  <section class="r-section">
+    <h2 class="r-title">Summary</h2>
+    <p class="r-flat">
+      Senior Product Manager with 6 years building and scaling consumer products across India, Southeast Asia, and EMEA.
+      Track record of owning discovery, booking funnels, pricing, payments, and customer experience — driving 40% conversion
+      improvements and $30M in annual realised revenue. Leads cross-functional teams across Engineering, Design, Data Science,
+      Marketing, and Brand, and manages junior product managers. Builds AI-native applications using GenAI, RAG, FastAPI,
+      and modern evaluation frameworks.
+    </p>
+  </section>
+
+  <section class="r-section">
+    <h2 class="r-title">Experience</h2>
+
+    <div class="r-role-head">
+      <div><h3>Senior Product Manager II — Direct Demand (Global)</h3><p class="r-company">OYO Rooms</p></div>
+      <p class="r-date">Aug 2023 — Present</p>
+    </div>
+    <ul class="r-points">
+      <li>Led revenue growth across App and Web for the global direct-demand business, managing 3 PMs and 2 product analysts.</li>
+      <li>Built an AI-powered video platform automating promo video creation, addressing inconsistent property content and driving a $2M increase in annual revenue.</li>
+      <li>Launched CheckIn, a new app for premium property discovery — scaled to 40K+ DAU and $1M in annual revenue.</li>
+      <li>Improved hotel price transparency globally, lifting conversion 8% and adding $5M in annual revenue via A/B testing.</li>
+      <li>Optimised a $1.5M regional brand campaign's acquisition-to-conversion funnel with Brand and Ops.</li>
+      <li>Launched a personalised homepage and 3-click booking flow, increasing conversion 4% (~$3M annual revenue).</li>
+    </ul>
+
+    <div class="r-role-head">
+      <div><h3>Senior Product Manager I — Consumer &amp; Revenue (India &amp; SEA)</h3><p class="r-company">OYO Rooms</p></div>
+      <p class="r-date">Aug 2022 — Jul 2023</p>
+    </div>
+    <ul class="r-points">
+      <li>Revamped OYO's design system and redesigned global D2C apps for a consistent booking experience.</li>
+      <li>Designed a prepayment framework for India, Indonesia &amp; Malaysia, cutting revenue leakage and adding $7M in annual realised revenue.</li>
+    </ul>
+
+    <div class="r-role-head">
+      <div><h3>Product Manager III &amp; II — Consumer Apps (India)</h3><p class="r-company">OYO Rooms</p></div>
+      <p class="r-date">Sep 2020 — Jul 2022</p>
+    </div>
+  </section>
+
+  <section class="r-section">
+    <h2 class="r-title">Technical Projects</h2>
+    <p class="r-flat">
+      Ytinerary — AI travel planner generating personalised, map-based multi-day itineraries from user intent.<br>
+      Blog-Writing Agent — LangGraph agent with real-time Tavily search for research-driven content generation.<br>
+      Churn Prediction API — FastAPI + Pydantic service serving XGBoost / Random Forest models.<br>
+      Sentiment Analysis API — Real-time text classification via FastAPI and an optimised LSTM model.
+    </p>
+  </section>
+
+  <section class="r-section">
+    <h2 class="r-title">Skills</h2>
+    <p class="r-flat">
+      <strong>Product:</strong> Product Strategy, Roadmapping, Problem Discovery, User &amp; Market Research, Funnel Optimization,
+      A/B Testing, Growth Strategy, P&amp;L Ownership, GTM Planning, Cross-functional Leadership, Figma, SQL<br><br>
+      <strong>Technical:</strong> GenAI &amp; LLM Systems, Agentic AI, RAG, LangChain / LangGraph, TensorFlow/Keras, Scikit-learn,
+      FastAPI, Docker, Git &amp; GitHub, MLOps
+    </p>
+  </section>
+
+  <section class="r-section">
+    <h2 class="r-title">Education</h2>
+    <ul class="r-list">
+      <li><span>MBA, MDI Gurgaon — Marketing &amp; Finance</span><span>2018–2020</span></li>
+      <li><span>B.Tech, Civil Engineering, IIT Roorkee</span><span>2013–2017</span></li>
+      <li><span>Growth Marketing Minidegree, CXL Institute</span><span>2020</span></li>
+    </ul>
+  </section>
+
+  <section class="r-section">
+    <h2 class="r-title">Awards</h2>
+    <ul class="r-list">
+      <li><span>Direct Demand Growth</span><span>Q1 2026</span></li>
+      <li><span>Big Impact Award</span><span>Q3 2024</span></li>
+      <li><span>Building Block Product Excellence Award</span><span>Q4 2022</span></li>
+      <li><span>Big Impact Award</span><span>Q2 2022</span></li>
+      <li><span>Product Innovation Award</span><span>Q2 2021</span></li>
+    </ul>
+  </section>
+
+</div>
+
+</body>
+</html>
