@@ -35,6 +35,12 @@ if (prefersReducedMotion) {
     { threshold: 0.15, rootMargin: '0px 0px -40px 0px' }
   );
   revealEls.forEach((el) => revealObserver.observe(el));
+
+  // Safety net: a throttled/backgrounded tab can delay IntersectionObserver
+  // callbacks indefinitely, which would otherwise leave content invisible.
+  setTimeout(() => {
+    revealEls.forEach((el) => el.classList.add('is-in'));
+  }, 2000);
 }
 
 // Count-up stats
