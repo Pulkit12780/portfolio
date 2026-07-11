@@ -72,22 +72,6 @@ const countObserver = new IntersectionObserver(
 );
 statEls.forEach((el) => countObserver.observe(el));
 
-// Live IST clock
-const timeEl = document.getElementById('localTime');
-if (timeEl) {
-  function updateClock() {
-    const formatted = new Intl.DateTimeFormat('en-IN', {
-      timeZone: 'Asia/Kolkata',
-      hour: 'numeric',
-      minute: '2-digit',
-      hour12: true,
-    }).format(new Date());
-    timeEl.textContent = `${formatted} IST`;
-  }
-  updateClock();
-  setInterval(updateClock, 30000);
-}
-
 // Custom cursor dot (fine-pointer devices only)
 const cursorDot = document.getElementById('cursorDot');
 if (cursorDot && hasFinePointer) {
@@ -98,8 +82,13 @@ if (cursorDot && hasFinePointer) {
     cursorDot.classList.add('is-active');
   });
   function follow() {
-    cx += (tx - cx) * 0.25;
-    cy += (ty - cy) * 0.25;
+    if (prefersReducedMotion) {
+      cx = tx;
+      cy = ty;
+    } else {
+      cx += (tx - cx) * 0.25;
+      cy += (ty - cy) * 0.25;
+    }
     cursorDot.style.transform = `translate(${cx}px, ${cy}px) translate(-50%, -50%)`;
     requestAnimationFrame(follow);
   }
